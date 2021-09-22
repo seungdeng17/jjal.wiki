@@ -18,7 +18,7 @@ base path: /api
 
 |Endpoint|Method|Params|Description|
 |:---:|:---:|:---:|:---:|
-|/items|get|page(number)|페이지별 게시물|
+|/items|GET|page(number)|페이지별 게시물|
 
 <br/>
 <hr/>
