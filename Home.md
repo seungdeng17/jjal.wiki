@@ -34,6 +34,6 @@ https://stackoverflow.com/questions/10849687/express-js-how-to-get-remote-client
 ### 푸시 메시지 필터
 socket 연결시 고유 아이디를 key로 서버에서 map 데이터를 구성 / key(소켓 아이디): value(클라이언트에서 조회중인 게시물 아이디)
 <br/>
-클라이언트에서 특정 게시물 조회시 payload에 post id를 담아서 메시지를 보내야함
+클라이언트에서 특정 게시물 조회시 payload에 post id를 담아 메시지 보내야함
 
 <br/>
