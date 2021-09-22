@@ -1,12 +1,12 @@
 ### client
 - react
 - recoil
-- react-query (필요시)
+- react-query
 
 ### server
 - express
 - mongoDB
-- s3 이미지 서버(등록 게시물, 임시 등록 게시물로 나눌 필요가 있는지 검토)
+- s3
 - web socket
 
 <br/>
