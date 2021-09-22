@@ -16,9 +16,10 @@
 
 base path: /api
 
-|Endpoint|Method|Params|Description|
+|URL|Method|Params|Description|
 |:---:|:---:|:---:|:---:|
-|/items|GET|page(number)|페이지별 게시물|
+|/image|GET|page(number)|페이지별 게시물|
+|/image|POST|key(string), image_url(string), tag(string[])|이미지 등록 요청|
 
 <br/>
 <hr/>
